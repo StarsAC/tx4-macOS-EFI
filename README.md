@@ -30,16 +30,16 @@
 - 摄像头
 - 休眠和唤醒
 - 充电状态
-- Wi-Fi（支持 WiFi6，macOS 原生 Wi-Fi 菜单）
+- Wi-Fi（对于AX210，支持 WiFi6，macOS 原生 Wi-Fi 菜单）
 - 蓝牙
 - 屏幕亮度调节
 - DP 热插拔
 - 分辨率调节
+- Virtualization（借助[RyzenHV](https://github.com/OverlordDev/ryzen-hypervisor.framework)项目，现Docker Desktop已经工作正常）
 
 ## Not Working：
 - Wi—Fi/Bluetooth（对于 MT7921，联发科网卡驱动仍在完善中）
 - 部分图形加速场景仍有问题（需要等待NullMoth显卡驱动更新）
-- Virtualization（AMD 平台无解，Docker 等需要虚拟 linux 的软件需要使用软件虚拟化）
 - DP 外放声音（需要等待显卡驱动完善）
 
 ## Links(Docs/Helpers/Tools)：
@@ -48,8 +48,8 @@
 - [Hackintool](https://github.com/benbaker76/Hackintool/releases)
 - [1401 Project/NV Driver](https://nullmothsystems.com/)
 - [Codex/ChatGPT Intel mac version](https://chatgpt.com/codex/)
+- [RyzenHV](https://github.com/OverlordDev/ryzen-hypervisor.framework)
 
 ## Thanks:
 - Hackintosh community
-- CNIC
 - ChatGPT 6 Astra / ChatGPT desktop
